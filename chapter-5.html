@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ch5 · Carbon accounting — SR&amp;CA Revision</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-chap="7">
+<div class="layout">
+<aside class="toc" aria-label="Sections"></aside>
+<main>
+
+<header class="chap-head">
+  <div class="eyebrow">Chapter 5</div>
+  <h1>Carbon accounting</h1>
+  <p class="lede">Practices for <b>measuring, evaluating, reporting and managing</b> greenhouse gas emissions. Expect at least one calculation-style or case question here.</p>
+  <div class="legend"><span class="chip key">★ Must know</span><span class="chip ex">Example</span><span class="chip fr">🇫🇷 Français</span><span class="chip trap">⚠ Trap</span><span class="chip mi">Good to know</span><span class="chip mockc">◆ Asked in mock</span></div>
+</header>
+
+<div class="two">
+    <div class="card g"><h4>1 · Measuring emissions</h4>Boundaries &amp; scopes · measuring and estimating · aggregating with CO₂e</div>
+    <div class="card r"><h4>2 · Evaluating &amp; managing</h4>Objectives and performance · pathways and carbon budgets · carbon pricing</div>
+  </div>
+
+  <h2 id="c5-bound">Boundaries &amp; scopes (GHG Protocol) <span class="mock">◆ Mock MCQ 4</span></h2>
+  <h3>1. Organizational boundary: which entities are "us"?</h3>
+  <div class="tbl-wrap"><table>
+    <tr><th>Approach</th><th>Rule</th></tr>
+    <tr><td class="k">Equity share</td><td>Account for emissions <b>in proportion to economic interest</b></td></tr>
+    <tr><td class="k">Financial control</td><td>100% of operations the company <b>financially controls</b></td></tr>
+    <tr><td class="k">Operational control</td><td>100% of operations where the company can <b>implement operating policies</b></td></tr>
+  </table></div>
+  <div class="box fr"><span class="tag">🇫🇷 En français</span><p><strong>Périmètre organisationnel</strong> = quelles entités on compte comme « nous ». <strong>Quote-part</strong> (equity share) = on compte selon le <strong>% de participation</strong> (40 % d'une coentreprise → 40 % de ses émissions). <strong>Contrôle opérationnel</strong> = 100 % de ce qu'on dirige, <strong>0 %</strong> de ce qu'on ne dirige pas.</p></div>
+<h3>2. Operational boundary: which emissions, and how?</h3>
+  <figure class="fig">
+    <div class="three">
+      <div class="card y"><h4 style="color:var(--soft)">UPSTREAM: Scope 3</h4>Purchased goods &amp; services (e.g. steel, milk), capital goods, transport, business travel, commuting, fuel-related activities</div>
+      <div class="card r"><h4 style="color:var(--red)">REPORTING COMPANY</h4><b>Scope 1</b>: <b>direct</b> emissions from owned/controlled sources (combustion in own boilers, furnaces, vehicles; process emissions)<br><br><b>Scope 2</b>: indirect emissions from <b>purchased energy</b> (electricity, heat, steam)</div>
+      <div class="card y"><h4 style="color:var(--soft)">DOWNSTREAM: Scope 3</h4>Transport &amp; distribution, <b>use of sold products</b>, end-of-life, investments, franchises</div>
+    </div>
+    <figcaption>Scope 3 = all other <b>indirect value-chain</b> emissions</figcaption>
+  </figure>
+  <div class="box fr"><span class="tag">🇫🇷 En français</span><p><strong>Scope 1</strong> = ce que l'entreprise brûle ou émet <strong>elle-même</strong> (son gaz, ses véhicules). <strong>Scope 2</strong> = l'<strong>énergie achetée</strong> (électricité, chaleur). <strong>Scope 3</strong> = tout le reste de la chaîne : en <strong>amont</strong> (l'acier acheté) et en <strong>aval</strong> (les clients qui utilisent les chaudières vendues).</p></div>
+<div class="box trap"><span class="tag">⚠ Exam trap (mock MCQ 4): gas-boiler manufacturer</span>
+    <ul>
+      <li>Gas burnt in its own plants = <b>Scope 1</b>; purchased electricity = <b>Scope 2</b>. ✔</li>
+      <li>Customers burning gas in its boilers = <b>downstream Scope 3</b> (use of sold products). ✔</li>
+      <li>40% JV without operational control: <b>equity share</b> puts 40% in Scope 1; <b>operational control</b> puts <b>none</b> in Scope 1. ✘ "both approaches include 40%"</li>
+      <li>Purchased steel is <b>upstream Scope 3</b>: the organizational boundary doesn't set the outer limit of the inventory. ✘</li>
+      <li>Renewable contracts lower <b>market-based</b> Scope 2 only; <b>location-based</b> is unchanged. ✘</li>
+    </ul>
+  </div>
+  <div class="box ex"><span class="tag">Example: outsourcing (Aurora)</span> Aurora sells its aircraft and buys the same flights from another airline: 100,000 t CO₂e moves from <b>Scope 1 to Scope 3</b>, and actual emissions are <b>unchanged</b>. It cannot claim progress. Check whether Scope 3 is covered by the target and whether the base year is recalculated.</div>
+
+  <h2 id="c5-est">Measuring &amp; estimating emissions <span class="mock">◆ Mock Q3b</span></h2>
+  <p>Emissions = <b>activity data × emission factor</b> (or direct measurement).</p>
+  <div class="tbl-wrap"><table>
+    <tr><th>Method</th><th>Activity data</th><th>Emission factor</th><th>+ / −</th></tr>
+    <tr><td class="k">Spend-based</td><td>Expenditure (€)</td><td>Average emissions per € spent</td><td>+ cheap, data from financial systems, good first overview and hotspots<br>− <b>driven by prices</b>, not physical reality</td></tr>
+    <tr><td class="k">Physical activity-based</td><td>Fuel, tonnes, km</td><td>Industry-average per physical unit</td><td>+ removes the price effect<br>− averages ignore differences between suppliers</td></tr>
+    <tr><td class="k">Supplier-specific</td><td>Quantity bought</td><td>Supplier's product emissions</td><td>+ reflects real conditions and captures supplier improvements<br>− costly, hard to verify, comparability issues</td></tr>
+  </table></div>
+  <figure class="fig">
+    <svg viewBox="0 0 520 250">
+      <line x1="30" y1="200" x2="500" y2="200" stroke="#bbb"/>
+      <g font-size="12" text-anchor="middle">
+        <rect x="55" y="80" width="50" height="120" fill="#C7CCD6"/><text x="80" y="74">200</text>
+        <rect x="110" y="50" width="50" height="150" fill="#D7263D"/><text x="135" y="44" font-weight="700" fill="#D7263D">250 (+25%)</text>
+        <rect x="215" y="80" width="50" height="120" fill="#C7CCD6"/><text x="240" y="74">200</text>
+        <rect x="270" y="80" width="50" height="120" fill="#C27803"/><text x="295" y="74" font-weight="700" fill="#C27803">200 (0%)</text>
+        <rect x="375" y="80" width="50" height="120" fill="#C7CCD6"/><text x="400" y="74">200</text>
+        <rect x="430" y="128" width="50" height="72" fill="#1B8A5A"/><text x="455" y="122" font-weight="700" fill="#1B8A5A">120 (−40%)</text>
+        <text x="108" y="222" font-weight="700" font-size="13">Spend-based</text>
+        <text x="268" y="222" font-weight="700" font-size="13">Physical activity</text>
+        <text x="428" y="222" font-weight="700" font-size="13">Supplier-specific</text>
+        <text x="268" y="244" fill="#6B7280">grey = old supplier · colour = new low-carbon supplier (t CO₂e)</text>
+      </g>
+    </svg>
+    <figcaption>Switching to low-carbon steel: 100 t, price €800 → €1,000/t, real intensity 2.0 → 1.2 t CO₂e/t</figcaption>
+  </figure>
+  <div class="box key"><span class="tag">★ Why it matters</span> The estimation method decides whether the accounting system can <b>see decarbonisation</b>. Spend-based can <b>punish</b> a manager who pays more for cleaner inputs, so <b>accounting can discourage the right behaviour</b>. Companies often <b>combine methods</b> and invest in specific data where emissions are large or controllable. Changes of method affect comparability over time.</div>
+  <div class="box ex"><span class="tag">Example (mock exam Q3b): dairy company</span> Milk prices rise sharply, quantities stay flat, yet spend-based emissions rise: an <b>artefact of prices</b>, not of the climate. Alternatives: <b>physical</b> (litres × industry average: removes the price effect but ignores farm differences in feed and manure) or <b>supplier-specific</b> (farm data: captures improvements, but costly and harder to compare).</div>
+
+  <div class="box fr"><span class="tag">🇫🇷 En français</span><p>Émissions = <strong>donnée d'activité × facteur d'émission</strong>. <strong>Spend-based</strong> = on part des <strong>euros dépensés</strong> : facile, mais si le prix du lait monte, les émissions « montent » alors que rien n'a changé physiquement. <strong>Activité physique</strong> = on part des <strong>litres ou tonnes</strong> : plus d'effet prix, mais une moyenne du secteur qui ne voit pas les bons fournisseurs. <strong>Spécifique au fournisseur</strong> = données réelles de chaque ferme : précis, mais coûteux et difficile à vérifier.</p><p>Message clé : la méthode décide si la comptabilité <strong>voit</strong> la décarbonation. Une mauvaise méthode peut même <strong>punir</strong> le manager qui achète plus propre (et plus cher).</p></div>
+<h2 id="c5-s2">Scope 2: location-based vs market-based <span class="mock">◆ Mock MCQ 4E</span></h2>
+  <div class="two">
+    <div class="card b"><h4>Location-based</h4>Average emissions intensity of the <b>grid</b> where electricity is consumed.<br><span class="eg">10,000 MWh × 0.4 = <b>4,000 t CO₂e</b></span></div>
+    <div class="card g"><h4>Market-based</h4>Emission factors from the company's <b>contractual purchases</b> (PPAs, guarantees of origin…).<br><span class="eg">10,000 MWh × 0 = <b>0 t CO₂e</b></span></div>
+  </div>
+  <p>Critical question: has buying "green" contracts actually <b>reduced emissions from electricity generation</b>? The physical electrons are the same.</p>
+
+  <div class="box fr"><span class="tag">🇫🇷 En français</span><p><strong>Location-based</strong> = on utilise l'intensité <strong>moyenne du réseau</strong> du pays. <strong>Market-based</strong> = on utilise ce qu'on a <strong>acheté par contrat</strong> (électricité verte). Un contrat vert fait baisser le <strong>market-based seulement</strong> ; le location-based ne bouge pas (piège du mock).</p></div>
+<h2 id="c5-co2e">CO₂e &amp; Global Warming Potential <span class="mock">◆ Mock Q3a</span></h2>
+  <div class="box key"><span class="tag">★ Definition</span> <span class="k">GWP</span> = the cumulative radiative effect of a mass of gas <b>relative to the same mass of CO₂</b> over a given <b>time horizon</b>. <span class="formula">mass of gas × GWP = mass of CO₂e</span>. It is a form of <b>commensuration</b> that enables inventories, comparison, target-setting and decision-making.</div>
+  <div class="tbl-wrap"><table>
+    <tr><th>Gas</th><th>GWP 20 years</th><th>GWP 100 years</th></tr>
+    <tr><td>CO₂</td><td class="num">1</td><td class="num">1</td></tr>
+    <tr><td>Fossil methane (CH₄)</td><td class="num"><b>~80</b></td><td class="num"><b>~28</b></td></tr>
+    <tr><td>Nitrous oxide (N₂O)</td><td class="num">~270</td><td class="num">~270</td></tr>
+  </table></div>
+  <p>Results <b>depend on the chosen time horizon</b>; equal CO₂e can mean <b>different climate effects over time</b>. Methane: strong short-term warming, short lifetime. CO₂: persists and accumulates, the main driver of long-term warming.</p>
+  <div class="box ex"><span class="tag">Example: two projects with the same CO₂e (Aurora / dairy mock Q3a)</span> Project A cuts <b>methane</b> (leaks; dairy farming), project B cuts <b>CO₂</b> (fleet; fossil heating), both by the same t CO₂e at GWP100. <b>Not equivalent:</b>
+    <ul>
+      <li><b>Climate effects</b>: methane cuts give strong near-term cooling; CO₂ cuts prevent cumulative long-term warming. With GWP20, methane would weigh ~3× more.</li>
+      <li><b>Business model and transition pathway</b>: does the project tackle the <b>core</b> emission source?</li>
+      <li><b>Financial consequences</b>: capex, savings, future carbon costs.</li>
+      <li><b>Persistence and scalability</b>: how long do the cuts last, and can they be extended?</li>
+    </ul>
+  </div>
+
+  <div class="box fr"><span class="tag">🇫🇷 En français</span><p><strong>CO₂e</strong> = une unité commune pour additionner des gaz différents : on multiplie chaque gaz par son <strong>GWP</strong> (son pouvoir de réchauffement comparé au CO₂, sur une durée donnée). C'est une forme de <strong>commensuration</strong>.</p><p>Limite (mock Q3a) : le <strong>méthane</strong> réchauffe très fort mais disparaît vite ; le <strong>CO₂</strong> reste des siècles. Donc 5 000 t CO₂e de méthane ≠ 5 000 t CO₂e de CO₂ pour le climat, et le résultat dépend de l'<strong>horizon</strong> choisi (20 ou 100 ans).</p></div>
+<h2 id="c5-decarb">Accounting for decarbonisation</h2>
+  <div class="two">
+    <div class="card b"><h4>Quantity-based instruments</h4>Targets, pathways, carbon budgets</div>
+    <div class="card r"><h4>Price-based instruments</h4>External and internal carbon pricing</div>
+  </div>
+
+  <h3>Net zero &amp; carbon credits</h3>
+  <p><b>SBTi net zero</b> = <b>deep reductions</b> across operations and the value chain + <b>neutralisation of residual emissions</b> through eligible <b>removals</b>.</p>
+  <div class="tbl-wrap"><table>
+    <tr><td class="k">Reduction</td><td>Lower emissions from an activity (less fossil fuel)</td></tr>
+    <tr><td class="k">Avoidance</td><td>Prevent emissions that would otherwise occur (avoided deforestation)</td></tr>
+    <tr><td class="k">Removal</td><td>Extract CO₂ from the atmosphere and store it (mineralisation, reforestation)</td></tr>
+  </table></div>
+  <p><span class="k">Carbon credits</span> = quantified mitigation outcomes (usually 1 t CO₂e each). Credits <b>outside the value chain do not reduce gross inventory emissions</b> and don't replace the required reductions.</p>
+  <div class="box ex"><span class="tag">Example: two "zero" balances</span>
+    <div class="tbl-wrap"><table>
+      <tr><th>Company A</th><th>Company B</th></tr>
+      <tr><td>Still emits 100 kt + buys 100 kt <b>avoidance</b> credits<br>Gross reduction: <b>0%</b></td><td>Cuts to 10 kt + 10 kt <b>durable removals</b><br>Gross reduction: <b>90%</b></td></tr>
+    </table></div>
+    Three principles: <b>gross reductions</b> (did activities change?) · <b>additionality &amp; baseline</b> (would it have happened anyway?) · <b>permanence &amp; double counting</b> (durable storage? claimed only once?)
+  </div>
+
+  <div class="box fr"><span class="tag">🇫🇷 En français</span><p><strong>Réduction</strong> = émettre moins. <strong>Évitement</strong> = empêcher des émissions qui auraient eu lieu. <strong>Absorption</strong> = retirer du CO₂ de l'air et le stocker. Acheter des crédits <strong>ne baisse pas</strong> les émissions brutes de l'inventaire. Les trois tests : les <strong>réductions brutes</strong>, l'<strong>additionnalité</strong> (ça aurait eu lieu sans ça ?) et la <strong>permanence / double comptage</strong>.</p></div>
+<h3>Absolute vs intensity</h3>
+  <div class="box ex"><span class="tag">Example: growing manufacturer</span>
+    <div class="tbl-wrap"><table>
+      <tr><th></th><th>Year 1</th><th>Year 2</th><th>Change</th></tr>
+      <tr><td>Production</td><td class="num">100,000 t</td><td class="num">130,000 t</td><td class="num">+30%</td></tr>
+      <tr><td>Intensity</td><td class="num">1.0 t CO₂e/t</td><td class="num">0.8 t CO₂e/t</td><td class="num" style="color:var(--green)"><b>−20%</b></td></tr>
+      <tr><td>Absolute</td><td class="num">100,000 t CO₂e</td><td class="num">104,000 t CO₂e</td><td class="num" style="color:var(--red)"><b>+4%</b></td></tr>
+    </table></div>
+    Always read intensity <b>alongside absolute</b> emissions, activity levels, the denominator and the product mix.
+  </div>
+
+  <h3>Targets, pathways &amp; carbon budgets</h3>
+  <p>A <b>target</b> sets a level for a given year; a <b>pathway</b> traces emissions over time. The <span class="k">global carbon budget</span> is the remaining cumulative CO₂ for a given warming limit. <b>Timing matters</b>, because cumulative emissions are what warm the planet.</p>
+  <figure class="fig">
+    <svg viewBox="0 0 440 250">
+      <line x1="50" y1="210" x2="420" y2="210" stroke="#bbb"/><line x1="50" y1="25" x2="50" y2="210" stroke="#bbb"/>
+      <g font-size="11" fill="#6B7280" text-anchor="middle">
+        <text x="70" y="226">2026</text><text x="155" y="226">2027</text><text x="240" y="226">2028</text><text x="325" y="226">2029</text><text x="410" y="226">2030</text>
+        <text x="32" y="34">100</text><text x="32" y="124">50</text><text x="32" y="214">0</text>
+      </g>
+      <polyline points="70,30 155,102 240,120 325,129 410,156" fill="none" stroke="#1B8A5A" stroke-width="3"/>
+      <polyline points="70,30 155,39 240,48 325,66 410,156" fill="none" stroke="#D7263D" stroke-width="3"/>
+      <text x="170" y="122" font-size="13" font-weight="700" fill="#1B8A5A">A: early cuts, 285 kt cumulative</text>
+      <text x="200" y="30" font-size="13" font-weight="700" fill="#D7263D">B: late cuts, 395 kt cumulative</text>
+      <text x="245" y="246" font-size="11" text-anchor="middle" fill="#14213D">Both reach −70% in 2030, but B emits 110 kt more along the way</text>
+    </svg>
+  </figure>
+
+  <div class="box fr"><span class="tag">🇫🇷 En français</span><p>Ce qui réchauffe la planète, c'est le <strong>cumul</strong> des émissions. Deux entreprises qui atteignent −70 % en 2030 n'ont pas le même impact si l'une réduit <strong>tôt</strong> et l'autre <strong>tard</strong> : il faut regarder la <strong>trajectoire</strong>, pas seulement l'objectif final.</p></div>
+<h2 id="c5-budget">Internal carbon budgets <span class="mock">◆ Mock Q3c</span></h2>
+  <p>An <span class="k">internal carbon budget</span> sets the <b>maximum CO₂e</b> a unit may emit in a period. It translates long-term targets into short-term operational constraints.</p>
+  <div class="three">
+    <div class="card b"><h4>Operational planning</h4>Teams plan within annual limits</div>
+    <div class="card b"><h4>Allocation of responsibility</h4>Distributes allowed emissions across units</div>
+    <div class="card b"><h4>Performance monitoring</h4>Actual vs budget: on track?</div>
+  </div>
+  <p><b>Design choices:</b></p>
+  <ul>
+    <li><b>Allocation rule</b>: <i>historical</i> (simple, but favours big emitters) · <i>activity-based</i> · <i>strategic</i>.</li>
+    <li><b>Adjustment rules</b>: <i>flexible</i> (fairer, weaker discipline) vs <i>strict</i> (credible, can be unrealistic).</li>
+    <li><b>Consistency</b> with the long-term pathway (linear, stepwise or technology-based decline).</li>
+  </ul>
+  <div class="box ex"><span class="tag">Example: Aurora</span> Budget 1.20 Mt, planned schedule 1.18 Mt; marketing wants profitable extra flights (+0.06 Mt), which would exceed the budget. Hard cap or one factor among others? Allocating between short-haul and long-haul (historical vs activity vs strategy) decides <b>where reductions must come from</b>. Ground ops has used 30k of its 50k t by mid-year because of a hot summer: enforce, revise, or adjust next year? <b>Budgets are not neutral</b>: how deviations are handled decides whether they are taken seriously or remain symbolic.</div>
+
+  <div class="box fr"><span class="tag">🇫🇷 En français</span><p><strong>Budget carbone interne</strong> = un <strong>plafond d'émissions</strong> par unité et par an, comme un budget financier mais en tonnes de CO₂. Il transforme l'objectif de long terme en <strong>contraintes concrètes</strong>.</p><p>Choix de conception (mock Q3c) : la <strong>règle de répartition</strong> (historique = simple mais favorise les gros pollueurs ; selon l'activité ; selon la stratégie) et la gestion des <strong>dépassements</strong> (souple ou stricte). Un budget n'est <strong>pas neutre</strong>.</p></div>
+<h2 id="c5-price">Carbon pricing <span class="mock">◆ Mock Q3c</span></h2>
+  <h3>External</h3>
+  <div class="two">
+    <div class="card r"><h4>Carbon tax</h4>The regulator <b>fixes the price</b>; the quantity emitted depends on firms' responses.</div>
+    <div class="card r"><h4>Emissions trading (cap-and-trade, e.g. EU ETS)</h4>The regulator <b>fixes the quantity</b> (cap on allowances); trading sets the price.</div>
+  </div>
+  <div class="tbl-wrap"><table>
+    <tr><td><b>ETS allowance</b></td><td>Right to emit 1 t under a regulated scheme</td></tr>
+    <tr><td><b>Carbon credit</b></td><td>Quantified mitigation outcome, typically 1 t CO₂e</td></tr>
+    <tr><td><b>Guarantee of Origin</b></td><td>Energy-source attribute of 1 MWh of generated energy</td></tr>
+  </table></div>
+  <h3>Internal carbon pricing</h3>
+  <p>An internally chosen <b>price per t CO₂e</b> that brings carbon onto the same footing as other costs.</p>
+  <div class="two">
+    <div class="box key" style="margin:0"><span class="tag">★ Shadow price</span>Hypothetical cost used in <b>investment analysis</b> (NPV, ranking). <b>No money changes hands.</b></div>
+    <div class="box key" style="margin:0"><span class="tag">★ Internal fee / tax</span><b>Real internal charge</b> to business units based on their emissions, like a transfer price. Affects budgets and incentives.</div>
+  </div>
+  <p><b>Design choices:</b> <b>price level</b> (too low has no effect; too high or poorly justified distorts decisions and meets resistance) · price trajectory · scope of application · emission basis and boundaries.</p>
+  <div class="box ex"><span class="tag">Example: three uses at Aurora</span>
+    <ol>
+      <li><b>Investment appraisal (shadow price):</b> aircraft A is €5m cheaper but emits 2,000 t more per year. 2,000 × €100 = €200k/yr, a present value of ≈ €3m over 25 years: <b>still below €5m</b>, so A stays preferable at this price.</li>
+      <li><b>Scenario analysis:</b> a SAF contract at €80/t flat is unattractive, at €140/t borderline, at €220/t one of the best options. Approved because it holds up in scenarios consistent with the transition pathway.</li>
+      <li><b>Budgeting (internal fee):</b> regional route, 2,500 t × €120 = €300k fee; margin €250k becomes <b>−€50k</b>, so management rethinks frequency, aircraft type or the route itself.</li>
+    </ol>
+  </div>
+
+  <div class="box fr"><span class="tag">🇫🇷 En français</span><p><strong>Prix fictif</strong> (shadow price) = un prix du carbone utilisé seulement dans les <strong>calculs d'investissement</strong> ; <strong>aucun argent ne circule</strong>. <strong>Redevance interne</strong> (internal fee) = on <strong>facture vraiment</strong> chaque unité selon ses émissions, ce qui touche ses résultats.</p><p>Choix de conception clé : le <strong>niveau du prix</strong>. Trop bas, il ne change aucune décision ; trop haut ou mal justifié, il fausse les choix et crée des résistances.</p></div>
+<h2 id="c5-crit">Critical lenses on carbon accounting</h2>
+  <div class="three">
+    <div class="card r"><h4>Relative vs absolute</h4>Efficiency gains are highlighted while total emissions rise.</div>
+    <div class="card r"><h4>Economization &amp; commensuration</h4>CO₂e and pricing turn heterogeneous climate impacts into one tradable unit, "worth" a price.</div>
+    <div class="card r"><h4>"Carbon neutral" via offsetting</h4>Mixes avoidance, reductions and temporary removals into one number, without deep decarbonisation.</div>
+  </div>
+  <div class="box key"><span class="tag">★ Five questions to ask about any climate number</span>
+    <ol>
+      <li><b>Boundaries</b>: what's in, what's out? Would another boundary change the conclusion?</li>
+      <li><b>Assumptions</b>: emission factors, price paths, lifetimes, scenarios?</li>
+      <li><b>Translation</b>: physical measurement → management control → financial statements: what is lost or added?</li>
+      <li><b>Incentives</b>: who benefits from the number being lower or higher? What behaviour does it encourage?</li>
+      <li><b>Physical vs accounting reality</b>: actual atmospheric outcome, or an accounting construct (CO₂e, offsets, internal prices)?</li>
+    </ol>
+  </div>
+
+<div class="box fr"><span class="tag">🇫🇷 En français</span><p>Les 5 réflexes critiques face à un chiffre climat : quel <strong>périmètre</strong> ? quelles <strong>hypothèses</strong> ? qu'est-ce qui se <strong>perd dans la traduction</strong> ? qui a <strong>intérêt</strong> à ce que le chiffre soit bas ? est-ce une baisse <strong>réelle</strong> dans l'atmosphère ou un <strong>artifice comptable</strong> (crédits, CO₂e) ?</p></div>
+
+</main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
